@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { Button } from '../common/Button';
+import heroPicture from '../../assets/hero-picture.png';
 
 export function Hero() {
   const { t } = useTranslation();
@@ -63,7 +64,8 @@ export function Hero() {
         <div className="relative animate-rise-in" style={{ animationDelay: '120ms' }}>
           <div className="overflow-hidden rounded-3xl">
             <img
-              src="https://images.pexels.com/photos/6001377/pexels-photo-6001377.jpeg?auto=format&fit=crop&w=1200&q=80"
+              // src="https://images.pexels.com/photos/6001377/pexels-photo-6001377.jpeg?auto=format&fit=crop&w=1200&q=80"
+              src={heroPicture}
               alt=""
               className="aspect-[4/3] w-full object-cover"
             />

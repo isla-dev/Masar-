@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { Button } from '../common/Button';
-
+import  Teacher  from '../../assets/teacher.jpeg'
 export function InstructorSection() {
   const { t } = useTranslation();
   const benefits = ['createCourses', 'reachStudents', 'earnFromCourses', 'trackProgress'] as const;
@@ -11,7 +11,7 @@ export function InstructorSection() {
       <div className="grid grid-cols-1 items-center gap-10 rounded-3xl bg-primary-900 p-10 lg:grid-cols-2 lg:p-16">
         <div className="overflow-hidden rounded-2xl">
           <img
-            src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=800&q=80"
+            src={Teacher}
             alt=""
             className="aspect-[4/3] w-full object-cover"
           />

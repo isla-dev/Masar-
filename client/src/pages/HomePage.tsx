@@ -9,7 +9,7 @@ import { TestimonialsSection } from '../components/landing/TestimonialsSection';
 import { StatsSection } from '../components/landing/StatsSection';
 import { CertificateSection } from '../components/landing/CertificateSection';
 import { FinalCtaSection } from '../components/landing/FinalCtaSection';
-
+import { AboutSection } from '../components/landing/AboutSection';
 export default function HomePage() {
   return (
     <div>
@@ -17,6 +17,7 @@ export default function HomePage() {
       <CategoriesSection />
       <FeaturedCoursesSection />
       <BenefitsSection />
+      <AboutSection />
       <TrendingCoursesSection />
       <FreeCoursesSection />
       <InstructorSection />

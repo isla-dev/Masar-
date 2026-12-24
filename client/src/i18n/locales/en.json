@@ -223,8 +223,8 @@
     "howItWorks": "You'll find the certificate ID on the certificate itself, or in the QR code."
   },
   "landing": {
-    "heroTitle": "Learn Skills. Build Your Future.",
-    "heroSubtitle": "Discover practical courses taught by experienced instructors and learn skills that can help you grow personally and professionally.",
+    "heroTitle": "Do you want to continue your education?",
+    "heroSubtitle": "Do you want to develop your skills, but your age prevents you from enrolling in vocational training centers? Masar+ is a digital platform that makes it all possible. Continue your education and earn two accredited certificates.",
     "exploreCourses": "Explore Courses",
     "startLearningFree": "Start Learning Free",
     "startLearning": "Start Learning",
@@ -247,6 +247,7 @@
       "earnCertificates": { "title": "Earn Certificates", "description": "Get a verifiable certificate the moment you complete a course." },
       "learnAnywhere": { "title": "Learn Anywhere", "description": "Works smoothly on your phone, tablet, or computer." }
     },
+    
     "freeTitle": "Start Learning for Free",
     "freeSubtitle": "Explore our collection of free courses and start developing new skills today.",
     "instructorTitle": "Share Your Knowledge",
@@ -292,5 +293,16 @@
     "categoryBeauty": "Beauty",
     "categoryBusiness": "Business",
     "categoryTechnology": "Technology"
+  },
+  "about": {
+  "title": "About Us",
+  "paragraph1": "Masar+ is a destination for digital transformation, aiming to guide trainees all the way to production and then marketing.",
+  "paragraph2": "The platform works as an economic accelerator that saves time and acts as an incubator for the projects of capable trainees, in a continuous chain that bridges the gap between education and training, and between training and production, because circumstances may prevent a user from continuing and combining the two goals.",
+  "step": {
+    "education": "Education",
+    "training": "Training",
+    "production": "Production",
+    "marketing": "Marketing"
   }
+}
 }

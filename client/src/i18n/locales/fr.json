@@ -223,8 +223,8 @@
     "howItWorks": "Vous trouverez l'identifiant sur le certificat lui-même, ou dans le code QR."
   },
   "landing": {
-    "heroTitle": "Apprenez des compétences. Construisez votre avenir.",
-    "heroSubtitle": "Découvrez des cours pratiques enseignés par des formatrices expérimentées et développez des compétences utiles pour votre vie personnelle et professionnelle.",
+    "heroTitle": "Vous souhaitez poursuivre vos études ?",
+    "heroSubtitle": "Vous souhaitez développer vos compétences, mais votre âge vous empêche de vous inscrire dans des centres de formation professionnelle ? Masar+ est une plateforme numérique qui vous offre cette possibilité. Poursuivez votre formation et obtenez deux certificats reconnus.",
     "exploreCourses": "Explorer les cours",
     "startLearningFree": "Commencer gratuitement",
     "startLearning": "Commencer",
@@ -247,6 +247,7 @@
       "earnCertificates": { "title": "Obtenez des certificats", "description": "Recevez un certificat vérifiable dès que vous terminez un cours." },
       "learnAnywhere": { "title": "Apprenez partout", "description": "Fonctionne parfaitement sur téléphone, tablette ou ordinateur." }
     },
+    
     "freeTitle": "Commencez à apprendre gratuitement",
     "freeSubtitle": "Découvrez notre sélection de cours gratuits et développez de nouvelles compétences dès aujourd'hui.",
     "instructorTitle": "Partagez votre savoir-faire",
@@ -292,5 +293,16 @@
     "categoryBeauty": "Beauté",
     "categoryBusiness": "Entrepreneuriat",
     "categoryTechnology": "Technologie"
+  },
+  "about": {
+  "title": "Qui sommes-nous ?",
+  "paragraph1": "Masar+ est une destination de la transformation numérique, qui vise à accompagner les stagiaires jusqu'à la phase de production, puis de commercialisation.",
+  "paragraph2": "La plateforme agit comme un accélérateur économique qui fait gagner du temps et joue le rôle d'incubateur pour les projets des stagiaires les plus compétents, dans une chaîne continue qui comble le fossé entre l'enseignement et la formation, puis entre la formation et la production, car certaines circonstances peuvent empêcher l'utilisateur de poursuivre et de concilier les deux objectifs.",
+  "step": {
+    "education": "Enseignement",
+    "training": "Formation",
+    "production": "Production",
+    "marketing": "Commercialisation"
   }
+}
 }
